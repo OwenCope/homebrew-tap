@@ -3,7 +3,7 @@ class DesignKit < Formula
   homepage "https://owencope.is-a.dev/proto/"
   url "https://owencope.is-a.dev/download/design-kit-0.1.0.tar.gz"
   version "0.1.0"
-  sha256 "5e1e271d0964b2e1beebf764afa2313e733a2ddbd59009bbb00fdce713633698"
+  sha256 "12c4a791055150a40b2932f8753c2da3612aa05af6cf957969139ace77345daa"
 
   depends_on :macos
 
