@@ -9,7 +9,7 @@ class DesignKit < Formula
 
   def install
     bin.install "bin/design-mcp", "bin/maccontrol", "bin/design-kit-setup"
-    libexec.install "libexec/design-kit-install.sh"
+    libexec.install Dir["libexec/*"]
   end
 
   def caveats
@@ -25,5 +25,7 @@ class DesignKit < Formula
   test do
     out = pipe_output("#{bin}/design-mcp", %Q({"jsonrpc":"2.0","id":1,"method":"tools/list"}\n))
     assert_match "design_route", out
+    assert_path_exists libexec/"design-kit.guides"
+    assert_path_exists libexec/"THIRD-PARTY-NOTICES.md"
   end
 end
