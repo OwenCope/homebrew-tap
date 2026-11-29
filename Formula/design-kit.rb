@@ -1,7 +1,7 @@
 class DesignKit < Formula
   desc "Taste for coding agents: the /design skill and the maccontrol MCP server"
   homepage "https://owencope.is-a.dev/proto/"
-  url "https://owencope.is-a.dev/download/design-kit-0.1.0.tar.gz"
+  url "https://github.com/OwenCope/homebrew-tap/releases/download/design-kit-0.1.0/design-kit-0.1.0.tar.gz"
   version "0.1.0"
   sha256 "74aea3c4942bd37a3d3f6b7c222c99e223f51b77ae6afae0105ad3215391c093"
 
