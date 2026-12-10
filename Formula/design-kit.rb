@@ -1,14 +1,15 @@
 class DesignKit < Formula
   desc "Taste for coding agents: the /design skill and the maccontrol MCP server"
   homepage "https://owencope.is-a.dev/proto/"
-  url "https://github.com/OwenCope/homebrew-tap/releases/download/design-kit-0.1.0/design-kit-0.1.0.tar.gz"
-  version "0.1.0"
-  sha256 "74aea3c4942bd37a3d3f6b7c222c99e223f51b77ae6afae0105ad3215391c093"
+  url "https://github.com/OwenCope/homebrew-tap/releases/download/design-kit-0.2.0/design-kit-0.2.0.tar.gz"
+  version "0.2.0"
+  sha256 "262001f3a13b94cc1ab28f738b8321039f47c2c8884423a3b852e56e7752d4b7"
 
   depends_on :macos
+  depends_on arch: :arm64
 
   def install
-    bin.install "bin/design-mcp", "bin/maccontrol", "bin/design-kit-setup"
+    bin.install "bin/design-mcp", "bin/maccontrol", "bin/design-kit-setup", "bin/design-kit-frame"
     libexec.install Dir["libexec/*"]
   end
 
